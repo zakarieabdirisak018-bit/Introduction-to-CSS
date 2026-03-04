@@ -1,1 +1,118 @@
 /* Your CSS goes here */
+
+*, ::before, ::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+height: 100vh;
+}
+
+.container{
+background-color: #454f6f;
+color: #fff;
+width: 100%;
+padding: 2rem 6rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-family: 'Arial bold';
+
+}
+.nav-bar{
+display: flex;
+ justify-content: center;
+align-items: center;
+gap: 20px;
+}
+.nav-bar a{
+display: inline-block;
+color: white;
+font-size: 1.50rem;
+text-decoration: none;
+font-family: 'Arial';
+
+}
+header{
+  background-color:#e6834c;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+  align-items: center;
+ height: 20vh;
+  padding: 3rem;
+  color: white;
+}
+
+header .hero-title{
+   font-weight: bold;
+   font-size: 4rem;
+    text-transform: uppercase;
+   font-family: 'Arial bold';
+}
+
+.hero-txt{
+ margin-top: 30px;
+text-transform: uppercase;
+font-size: 2rem;
+font-family: 'Arial';
+}
+#about{
+    background-color: aliceblue;
+    width: 90%;
+     margin: 30px auto;
+     font-family: 'Arial';
+     text-align: center;
+     font-family: 'Arial Black';
+     padding: 2rem 4rem ;
+}
+.abt-title{
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  font-family: 'Arial Black';
+  
+  
+}
+ #about p{
+   line-height: 1.3;
+   font-family: 'Arial Black';
+ }
+ .main{
+   width: 80%;
+   margin: 1.25rem auto;
+   padding: 1rem;
+ }
+ 
+ .pasta, .catering{
+   float: left;
+   width: 48%;
+   text-align: justify;
+   font-family: 'Arial bold';
+   margin-bottom: 25px;
+   
+ }
+ .rice, .contact{
+   width: 48%;
+   float: right;
+   text-align: justify;
+   font-family: 'Arial bold';
+   margin-bottom: 25px;
+   
+ }
+ .clear{
+   clear: both;
+ }
+ .pasta-title, .rice h1, .catering h1, .contact h1{
+   margin-bottom: 1.80rem;
+   text-transform: uppercase;
+   font-family: 'Arial bold';
+   text-align: center;
+ }
+ .contact ul{
+   list-style: none;
+   text-align: center;
+   font-family: 'Arial';
+ }
+ 
+ 
